@@ -15,6 +15,11 @@
 删除菜单：/admin/auth/deleteMenu
 ````
 
+````
+角色管理
+角色列表：/admin/noauth/getRoleList
+````
+
 > 用户端的接口分为3类：
 * main-common
 * main-user
