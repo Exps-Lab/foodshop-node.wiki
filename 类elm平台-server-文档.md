@@ -20,6 +20,12 @@
 角色列表：/admin/noauth/getRoleList
 ````
 
+````
+商铺管理
+定位当前：/admin/noauth/getCityInfo
+查找周围位置：/admin/noauth/place/search
+````
+
 > 用户端的接口分为3类：
 * main-common
 * main-user
