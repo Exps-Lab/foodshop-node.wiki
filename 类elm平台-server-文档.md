@@ -1,3 +1,8 @@
+> 通用common接口
+  
+````
+````
+
 > admin的接口以 "admin/" 开头
   
 ````
@@ -24,6 +29,12 @@
 商铺管理
 定位当前：/admin/noauth/getCityInfo
 查找周围位置：/admin/noauth/place/search
+商铺的分类：/noauth/shop/category
+商铺列表：/auth/shop/list
+商铺删除：/auth/shop/delete
+商铺添加：/auth/shop/add
+商铺更新：/auth/shop/update
+商铺详情：/auth/shop/detail
 ````
 
 > 用户端的接口分为3类：
