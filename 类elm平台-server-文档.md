@@ -40,7 +40,6 @@
 ````
 商品种类管理
 商品种类列表：/auth/foodCategory/list
-商品种类添加：/auth/foodCategory/add
 ````
 
 ````
