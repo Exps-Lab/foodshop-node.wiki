@@ -37,6 +37,21 @@
 商铺详情：/auth/shop/detail
 ````
 
+````
+商品种类管理
+商品种类列表：/auth/foodCategory/list
+商品种类添加：/auth/foodCategory/add
+````
+
+````
+商品管理
+商品列表：/auth/food/list
+商品删除：/auth/food/delete
+商品添加：/auth/food/add
+商品更新：/auth/food/update
+商品详情：/auth/food/detail
+````
+
 > 用户端的接口分为3类：
 * main-common
 * main-user
