@@ -39,16 +39,16 @@
 
 ````
 商品种类管理
-商品种类列表：/auth/foodCategory/list
+商品种类列表：/auth/foodCategory/list （参数：pageNum、pageSize、name-种类名称关键字、shop_id-关联商铺id-必填）
 ````
 
 ````
 商品管理
-商品列表：/auth/food/list
-商品删除：/auth/food/delete
-商品添加：/auth/food/add
-商品更新：/auth/food/update
-商品详情：/auth/food/detail
+商品列表：/auth/food/list （参数：pageNum、pageSize、name-商品名称关键字、shop_id-关联商铺id、food_category_id-关联商品种类id）
+商品详情：/auth/food/detail （参数：id-商品id）
+商品添加：/auth/food/add （参数：表单数据，包括 food_category_name-新建的商品种类名称、food_category_desc-新建的商品种类描述）
+商品更新：/auth/food/update （参数：表单数据、id-商品id、food_category_id_old-修改前商品关联的商品种类id）
+商品删除：/auth/food/delete （参数：id-商品id）
 ````
 
 > 用户端的接口分为3类：
