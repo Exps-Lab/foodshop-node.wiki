@@ -40,6 +40,7 @@
 ````
 商品种类管理
 商品种类列表：/auth/foodCategory/list （参数：pageNum、pageSize、name-种类名称关键字、shop_id-关联商铺id-必填）
+商品种类删除：/auth/foodCategory/delete （参数：id-种类id）
 ````
 
 ````
