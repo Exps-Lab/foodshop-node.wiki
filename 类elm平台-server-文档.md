@@ -53,9 +53,9 @@
 ````
 
 > 用户端的接口分为3类：
-* main-common
-* main-user
 * main-sale
+* main-user
+* main-order
 
 每一类都按对应类的开头产出接口
 
