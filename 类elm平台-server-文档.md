@@ -53,9 +53,9 @@
 ````
 
 > 用户端的接口分为3类：
-* sale
-* user
-* order
+* sale/
+* user/
+* order/
 
 > h5用户相关的接口以 "user/" 开头
 
