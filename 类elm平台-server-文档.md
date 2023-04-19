@@ -60,7 +60,7 @@
 > h5用户相关的接口以 "user/" 开头
 
 ````
-地址相关
+用户地址相关
 地址列表：/user/auth/address/list
 地址详情：/user/auth/address/detail (参数：address_id（number）)
 新增地址：/user/auth/address/add    (参数：
@@ -87,6 +87,13 @@ tag-地址标识（string），
 删除地址：/user/auth/address/delete  (参数：address_id（number）)
 根据传入定位返回离定位最近的一个地址：/user/auth/address/getNearAddress  (参数：now_pos-现在定位的经纬度(例如："39.9219, 116.44355")（string）)
 ````
+
+> h5订单相关的接口以 "order/" 开头
+
+````
+确认订单相关
+````
+
 
 [note]每一类都按对应类的开头产出接口
 
