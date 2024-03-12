@@ -1,4 +1,4 @@
-Welcome to the exp-express wiki!
+Welcome to the foodshop-node wiki
 
 # 这是项目的Wiki，有**开发或者产品信息**都可以记录在这里!
 
