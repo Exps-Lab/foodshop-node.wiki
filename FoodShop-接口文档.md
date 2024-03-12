@@ -14,6 +14,7 @@
 > 通用common接口
   
 ````
+获取用户和菜单信息：/auth/getCommonInfo
 ````
 
 > admin的接口以 "admin/" 开头
