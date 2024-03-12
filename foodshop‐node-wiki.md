@@ -11,7 +11,7 @@ Welcome to the foodshop-node wiki
 ##### https://www.npmjs.com/package/connect-mongo   持久化session
 
 ### 二、数据库表设计：
-> [点击访问库表设计](https://github.com/exp-express/exp-express/wiki/%E6%95%B0%E6%8D%AE%E5%BA%93%E8%AE%BE%E8%AE%A1)
+> [点击访问库表设计](https://github.com/Exps-Lab/foodshop-node/wiki/FoodShop-%E6%95%B0%E6%8D%AE%E5%BA%93%E8%AE%BE%E8%AE%A1%E6%96%87%E6%A1%A3)
 
 ### 三、输出的功能接口API文档：
-> [点击访问API文档](https://github.com/exp-express/exp-express/wiki/%E7%B1%BBelm%E5%B9%B3%E5%8F%B0-server-%E6%96%87%E6%A1%A3)
+> [点击访问API文档](https://github.com/Exps-Lab/foodshop-node/wiki/FoodShop-%E6%8E%A5%E5%8F%A3%E6%96%87%E6%A1%A3)
