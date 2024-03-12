@@ -105,9 +105,15 @@ tag-地址标识（string），
 > h5订单相关的接口以 "order/" 开头
 
 ````
-确认订单相关
+创建订单：/auth/order/create
+查看订单详情：/auth/order/detail
+查看订单列表：/auth/order/list
+取消订单：/auth/order/cancel
 ````
 
-
-[note]每一类都按对应类的开头产出接口
+> h5评论相关的接口以 "commit/" 开头
+````
+提交评论：/auth/comment/submit
+查看评论（店铺维度）：/noauth/comment/getByShopId
+````
 
